@@ -1,9 +1,28 @@
 # rock
 
+**An open-source alternative to [Brick](https://getbrick.com/), for Android.** No extra hardware to buy: any NFC tag works.
+
 A tiny Android app that locks your distracting apps behind a rock — any NFC tag you keep somewhere else.
 Tap the rock to lock. Tap it again to unlock. It can also wake you up: the alarm only stops when you tap the rock.
 
-Hand-drawn, two greys, Paleolithic mood. Inspired by [Brick](https://getbrick.com).
+Hand-drawn, two greys, Paleolithic mood.
+
+<p align="center">
+  <img src="docs/screenshots/01.png" width="24%" alt="Lock apps behind a rock" />
+  <img src="docs/screenshots/02.png" width="24%" alt="Tap once to lock" />
+  <img src="docs/screenshots/03.png" width="24%" alt="No more snooze button" />
+  <img src="docs/screenshots/04.png" width="24%" alt="Calm, set in stone" />
+</p>
+
+## rock vs Brick
+
+| | rock | Brick |
+|---|---|---|
+| Price | Free | Paid device |
+| Key | Any NFC tag you already have | Brick device |
+| Source | Open source | Closed |
+
+rock is an independent project. It is not affiliated with Brick.
 
 ## Download
 
